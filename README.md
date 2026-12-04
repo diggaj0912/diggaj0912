@@ -1,12 +1,12 @@
 # 👋 Hey there, I'm Diggaj
 
-### 🚀 Developer Relations Engineer | AI & Developer Ecosystems
+### 🚀 Forward Deployed Engineer | AI & Developer Ecosystems
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Developer+Relations+Engineer;Microsoft+Learn+Student+Ambassador;Google+Student+Ambassador;Community+Builder+%7C+Hackathon+Organizer;AI+%7C+Next.js+%7C+Node.js+%7C+LLM+APIs&font=Fira+Code&center=true&width=700&height=60&duration=3000&pause=1000&color=00C6FF&color2=0072FF&vCenter=true&size=24)](https://github.com/diggaj0912)
 
 ## 💫 About Me
 
-- 🧑‍💻 I'm a **Developer Relations Engineer** and **B.Tech AI student** (3rd year), passionate about building developer communities across India.
+- 🧑‍💻 I'm a **Forward Deployed Engineer** and **B.Tech AI student** (3rd year), passionate about building developer communities across India.
 - 🌐 Currently at **Snorkel AI**, helping developers unlock the power of data-centric AI and LLMs.
 - 🎯 **Microsoft Learn Student Ambassador** & **Google Student Ambassador** — organizing large-scale hackathons, campus outreach, and developer events nationwide.
 - 🤖 I build with **React, Next.js, Node.js, Python**, and AI/LLM APIs (OpenAI, Anthropic, GCP) to create impactful developer experiences.
