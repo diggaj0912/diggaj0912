@@ -89,9 +89,19 @@
  
 ## 🌍 Connect With Me
  
-|  |  |  |
-| --- | --- | --- |
-| [🔗 LinkedIn](https://www.linkedin.com/in/diggaj-sharma-575110266/) | [📧 Email](mailto:diggaj912@gmail.com) | [🐦 Twitter / X](https://x.com/Shar77250Diggaj) |
+<p align="center">
+  <b>Building with Java or LLMs, or running a hackathon? Let's talk.</b><br/>
+  I'm always happy to chat about backend engineering, AI apps and developer communities.
+</p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/diggaj-sharma-575110266/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzek0zOS4xNyAxMDdIMjEuMDZWNDguNzNoMTguMTF6bS05LTY2LjIxYTEwLjUgMTAuNSAwIDExMTAuNDktMTAuNSAxMC41IDEwLjUgMCAwMS0xMC41NCAxMC40OHpNMTA3IDEwN0g4OC44OVY3OC42NWMwLTYuNzUtLjEyLTE1LjQ0LTkuNDEtMTUuNDRzLTEwLjg3IDcuMzYtMTAuODcgMTVWMTA3SDUwLjUzVjQ4LjczaDE3LjM2djhoLjI0YzIuNDItNC41OCA4LjMyLTkuNDEgMTcuMTMtOS40MUMxMDMuNiA0Ny4yOCAxMDcgNTkuMzUgMTA3IDc1eiIvPjwvc3ZnPg%3D%3D" height="32" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/Shar77250Diggaj"><img src="https://img.shields.io/badge/X_%2F_Twitter-000000?style=for-the-badge&logo=x&logoColor=white" height="32" alt="X (Twitter)" /></a>&nbsp;
+  <a href="mailto:diggaj912@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/diggaj0912?tab=repositories"><img src="https://img.shields.io/badge/My_Projects-0072FF?style=for-the-badge&logo=github&logoColor=white" height="32" alt="GitHub projects" /></a>
+</p>
+ 
+<p align="center">📍 Gurugram, India</p>
  
 [![divider](https://github.com/yusufyusie/yusufyusie/raw/main/line.gif)](https://github.com/yusufyusie/yusufyusie/blob/main/line.gif)
  
